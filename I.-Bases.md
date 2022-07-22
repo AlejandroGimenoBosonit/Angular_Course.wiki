@@ -24,7 +24,7 @@ An Angular component should be compose with three main scripts:
 
 -Typescript File
 
-    Typescript class where we'll code our component's logic. This class will use an element called 'Component'. This component is a decorator that marks a class as an Angular component and provides configuration metadata that determines how the component should be processed, instantiated, and used at runtime.
+Typescript class where we'll code our component's logic. This class will use an element called 'Component'. This component is a decorator that marks a class as an Angular component and provides configuration metadata that determines how the component should be processed, instantiated, and used at runtime.
 
 - A basic typescript component sould be made of
     ```
